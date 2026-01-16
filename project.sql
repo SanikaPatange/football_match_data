@@ -16,21 +16,6 @@ CREATE TABLE results (
     neutral BOOLEAN
 );
 
-INSERT INTO results (match_id,date,home_team,away_team,home_score,away_score,tournament,city,country,neutral) VALUES
-(1,'2010-06-11','South Africa','Mexico',1,1,'World Cup','Johannesburg','South Africa',FALSE),
-(2,'2010-06-11','Uruguay','France',0,0,'World Cup','Cape Town','South Africa',FALSE),
-(3,'2010-06-12','Argentina','Nigeria',1,0,'World Cup','Johannesburg','South Africa',FALSE),
-(4,'2010-06-12','South Korea','Greece',2,0,'World Cup','Port Elizabeth','South Africa',FALSE),
-(5,'2010-06-13','England','USA',1,1,'World Cup','Rustenburg','South Africa',FALSE),
-(6,'2010-06-13','Germany','Australia',4,0,'World Cup','Durban','South Africa',FALSE),
-(7,'2010-06-14','Netherlands','Denmark',2,0,'World Cup','Johannesburg','South Africa',FALSE),
-(8,'2010-06-14','Japan','Cameroon',1,0,'World Cup','Bloemfontein','South Africa',FALSE),
-(9,'2010-06-14','Italy','Paraguay',1,1,'World Cup','Cape Town','South Africa',FALSE),
-(10,'2010-06-15','Brazil','North Korea',2,1,'World Cup','Johannesburg','South Africa',FALSE),
--- ... add matches up to 100
-(99,'2014-07-13','Germany','Argentina',1,0,'World Cup','Rio de Janeiro','Brazil',FALSE),
-(100,'2014-07-12','Brazil','Netherlands',0,3,'World Cup','Brasilia','Brazil',FALSE);
-
 -- =========================================
 -- 2. GOALSCORERS TABLE
 -- =========================================
@@ -44,21 +29,6 @@ CREATE TABLE goalscorers (
     own_goal BOOLEAN DEFAULT FALSE
 );
 
-INSERT INTO goalscorers (goal_id,match_id,scorer,team,minute,penalty,own_goal) VALUES
-(1,1,'Tshabalala','South Africa',55,FALSE,FALSE),
-(2,1,'Rafael Marquez','Mexico',79,FALSE,FALSE),
-(3,3,'Gabriel Heinze','Argentina',6,FALSE,FALSE),
-(4,5,'Steven Gerrard','England',4,FALSE,FALSE),
-(5,5,'Clint Dempsey','USA',40,FALSE,FALSE),
-(6,6,'Lukas Podolski','Germany',8,FALSE,FALSE),
-(7,6,'Miroslav Klose','Germany',68,FALSE,FALSE),
-(8,10,'Maicon','Brazil',55,FALSE,FALSE),
-(9,10,'Elano','Brazil',72,FALSE,FALSE),
-(10,97,'Klaas-Jan Huntelaar','Netherlands',94,TRUE,FALSE),
-(11,99,'Mario Götze','Germany',113,FALSE,FALSE),
-(12,100,'Robin van Persie','Netherlands',3,FALSE,FALSE),
-(13,100,'Georginio Wijnaldum','Netherlands',90,FALSE,FALSE);
-
 -- =========================================
 -- 3. SHOOTOUTS TABLE
 -- =========================================
@@ -71,19 +41,6 @@ CREATE TABLE shootouts (
     away_team_penalties INT
 );
 
-INSERT INTO shootouts (shootout_id,match_id,winner,first_shooter,home_team_penalties,away_team_penalties) VALUES
-(1,25,'Costa Rica','Costa Rica',5,4),
-(2,30,'Germany','Germany',4,2),
-(3,47,'Argentina','Argentina',4,3),
-(4,58,'Netherlands','Netherlands',5,3),
-(5,63,'Spain','Spain',3,2),
-(6,72,'Italy','Italy',4,3),
-(7,81,'Brazil','Brazil',5,4),
-(8,85,'France','France',4,3),
-(9,92,'England','England',4,2),
-(10,98,'Costa Rica','Costa Rica',5,4),
-(11,100,'Netherlands','Netherlands',4,3);
-
 -- =========================================
 -- 4. FORMER_NAMES TABLE
 -- =========================================
@@ -93,40 +50,6 @@ CREATE TABLE former_names (
     from_year INT NOT NULL,
     to_year INT NOT NULL
 );
-
-INSERT INTO former_names (country,name,from_year,to_year) VALUES
-('Germany','West Germany',1949,1990),
-('Germany','East Germany',1949,1990),
-('Yugoslavia','Serbia',1992,2006),
-('Yugoslavia','Montenegro',1992,2006),
-('Czechoslovakia','Czech Republic',1993,2000),
-('Czechoslovakia','Slovakia',1993,2000),
-('Soviet Union','Russia',1992,2000),
-('Soviet Union','Ukraine',1992,2000),
-('Soviet Union','Belarus',1992,2000),
-('Soviet Union','Georgia',1992,2000),
-('Soviet Union','Lithuania',1992,2000),
-('Soviet Union','Latvia',1992,2000),
-('Soviet Union','Estonia',1992,2000),
-('Netherlands Antilles','Curaçao',2010,2011),
-('Netherlands Antilles','Sint Maarten',2010,2011),
-('Rhodesia','Zimbabwe',1980,1980),
-('Persia','Iran',1930,1935),
-('East Indies','Indonesia',1930,1945),
-('Ceylon','Sri Lanka',1948,1972),
-('Burma','Myanmar',1948,1989),
-('Gold Coast','Ghana',1957,1960),
-('Southern Rhodesia','Zimbabwe',1966,1990),
-('Zaire','Democratic Republic of Congo',1971,1997),
-('Republic of Ireland','Ireland',1921,1950),
-('Trinidad & Tobago','Trinidad and Tobago',1962,1975),
-('British Guiana','Guyana',1966,1970),
-('Aden','Yemen',1963,1967),
-('South West Africa','Namibia',1966,1990),
-('Malaya','Malaysia',1957,1963),
-('North Yemen','Yemen',1967,1990),
-('South Yemen','Yemen',1967,1990),
-('East Germany','Germany',1990,1990);
 
 
 -- SELECT & FILTERING (Basic)
