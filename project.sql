@@ -99,12 +99,7 @@ join results r on g.match_id = r.match_id;
 -- 2)Find matches where a team won via shootout, showing the first shooter and penalties scored.
 select * from shootouts;
 
--- 3)Map historical team names to modern names in matches (join former_names & results).
-select * from former_names;
-select * from results;
-select f.name,r.home_team 
-from former_names f 
-join results r on f.country = r.country;
+ f.country = r.country;
 
 -- WINDOW FUNCTIONS (Advanced)
 
