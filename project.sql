@@ -96,9 +96,6 @@ select g.goal_id,g.scorer,r.date,r.tournament
 from goalscorers g
 join results r on g.match_id = r.match_id;
 
--- 2)Find matches where a team won via shootout, showing the first shooter and penalties scored.
-select * from shootouts;
-
  f.country = r.country;
 
 -- WINDOW FUNCTIONS (Advanced)
